@@ -297,3 +297,13 @@ flutter test
 ## Summary
 
 Academic OS هو تطبيق أكاديمي محلي مصمم لمساعدة الطالب على تنظيم حياته الدراسية بطريقة ذكية ومنظمة. يجمع بين إدارة المهام والمقررات، التذكيرات، والمعدلات، مع بنية واضحة وقاعدة بيانات محلية وآمنة، في تجربة Flutter متكاملة تناسب إدارة الحياة الجامعية اليومية.
+
+## M.GH.AL Technology Ecosystem
+
+Part of the M.GH.AL Technology Ecosystem. Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+
+- Website: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
