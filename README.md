@@ -1,7 +1,7 @@
 # Academic OS
 
 > Part of the M.GH.AL Technology Ecosystem  
-> Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+> Shared project developed by **Mohammed Ghaleb Alaosimi** and **Arafat Al-Kamali**.
 
 Academic OS هو نظام إدارة أكاديمية مبني على Flutter ويهدف إلى تنظيم حياة الطالب الجامعي داخل تطبيق واحد. يركز المشروع على دمج المهام الدراسية، المقررات، الجداول، التنبيهات، والتقييم الأكاديمي في واجهة موحدة وسهلة الاستخدام، مع اعتماد على التخزين المحلي الآمن والتصميم المعماري المنظم.
 
