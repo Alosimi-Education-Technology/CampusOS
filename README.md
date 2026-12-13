@@ -300,7 +300,7 @@ Academic OS هو تطبيق أكاديمي محلي مصمم لمساعدة ال
 
 ## M.GH.AL Technology Ecosystem
 
-Part of the M.GH.AL Technology Ecosystem. Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+Part of the M.GH.AL Technology Ecosystem. Shared project developed by **Mohammed Ghaleb Alaosimi** and **Arafat Al-Kamali**.
 
 - Website: https://mghalaosimi-web.vercel.app
 - GitHub: https://github.com/mghalaosimi-web
